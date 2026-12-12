@@ -1,3 +1,5 @@
+# Sheafr
+
 Private, temporary chat rooms that run on **your own computer**. No accounts, no servers
 that keep anything, no third-party requests.
 
